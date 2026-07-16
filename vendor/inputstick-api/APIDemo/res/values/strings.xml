@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">InputStick API Demo</string>
+    <string name="title_activity_keyboard_demo">Keyboard Demo</string>
+    <string name="title_activity_mouse_demo">Mouse Demo</string>
+    <string name="title_activity_media_demo">Media Demo</string>
+    <string name="title_activity_gamepad_demo">Gamepad Demo</string>
+    <string name="title_activity_touch_screen_demo">Touch Screen Demo</string>
+	<string name="title_activity_raw_hiddemo">Raw HID Demo</string>	
+
+    <string name="hello_world">Hello world!</string>
+
+
+</resources>

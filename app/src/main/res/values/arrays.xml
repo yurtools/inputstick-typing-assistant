@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Keyboard layouts supported by InputStickUtility. Values must match InputStick layout codes. -->
+    <string-array name="keyboard_layouts">
+        <item>English (US)</item>
+        <item>English (UK)</item>
+        <item>English (US International)</item>
+        <item>English (Dvorak)</item>
+        <item>French</item>
+        <item>French (Belgian)</item>
+        <item>French (Canadian)</item>
+        <item>French (Swiss)</item>
+        <item>German</item>
+        <item>German (Swiss)</item>
+        <item>German (Mac)</item>
+        <item>Spanish</item>
+        <item>Italian</item>
+        <item>Polish</item>
+        <item>Portuguese (Brazil)</item>
+        <item>Portuguese (Portugal)</item>
+        <item>Russian</item>
+        <item>Czech</item>
+        <item>Danish</item>
+        <item>Dutch</item>
+        <item>Croatian</item>
+        <item>Greek</item>
+        <item>Hebrew</item>
+        <item>Hungarian</item>
+        <item>Norwegian</item>
+        <item>Slovak</item>
+        <item>Swedish</item>
+    </string-array>
+
+    <string-array name="keyboard_layout_values">
+        <item>en-US</item>
+        <item>en-GB</item>
+        <item>en-US_INT</item>
+        <item>en-DV</item>
+        <item>fr-FR</item>
+        <item>fr-BE</item>
+        <item>fr-CA</item>
+        <item>fr-CH</item>
+        <item>de-DE</item>
+        <item>de-CH</item>
+        <item>de-DE_MAC</item>
+        <item>es-ES</item>
+        <item>it-IT</item>
+        <item>pl-PL</item>
+        <item>pt-BR</item>
+        <item>pt-PT</item>
+        <item>ru-RU</item>
+        <item>cs-CZ</item>
+        <item>da-DK</item>
+        <item>nl-NL</item>
+        <item>hr-HR</item>
+        <item>el-GR</item>
+        <item>he-IL</item>
+        <item>hu-HU</item>
+        <item>nb-NO</item>
+        <item>sk-SK</item>
+        <item>sv-SE</item>
+    </string-array>
+
+    <string-array name="tab_size_entries">
+        <item>2 spaces</item>
+        <item>4 spaces</item>
+        <item>8 spaces</item>
+    </string-array>
+
+    <string-array name="tab_size_values">
+        <item>2</item>
+        <item>4</item>
+        <item>8</item>
+    </string-array>
+</resources>

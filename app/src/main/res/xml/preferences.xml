@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <PreferenceCategory
+        android:title="@string/pref_category_menus"
+        app:key="pref_category_menus">
+
+        <SwitchPreferenceCompat
+            android:key="enable_direct_send"
+            android:title="@string/pref_title_enable_direct_send"
+            android:summary="@string/pref_summary_enable_direct_send"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="enable_editor"
+            android:title="@string/pref_title_enable_editor"
+            android:summary="@string/pref_summary_enable_editor"
+            android:defaultValue="true" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/pref_category_typing"
+        app:key="pref_category_typing">
+
+        <ListPreference
+            android:key="keyboard_layout"
+            android:title="@string/pref_title_keyboard_layout"
+            android:summary="@string/pref_summary_keyboard_layout"
+            android:defaultValue="en-US"
+            android:entries="@array/keyboard_layouts"
+            android:entryValues="@array/keyboard_layout_values" />
+
+        <SwitchPreferenceCompat
+            android:key="append_enter"
+            android:title="@string/pref_title_append_enter"
+            android:summary="@string/pref_summary_append_enter"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="preserve_tabs"
+            android:title="@string/pref_title_preserve_tabs"
+            android:summary="@string/pref_summary_preserve_tabs"
+            android:defaultValue="false" />
+
+        <ListPreference
+            android:key="tab_size"
+            android:title="@string/pref_title_tab_size"
+            android:summary="@string/pref_summary_tab_size"
+            android:defaultValue="4"
+            android:entries="@array/tab_size_entries"
+            android:entryValues="@array/tab_size_values"
+            android:dependency="preserve_tabs"
+            android:disableDependentsState="true" />
+
+        <SwitchPreferenceCompat
+            android:key="normalize_line_endings"
+            android:title="@string/pref_title_line_endings"
+            android:summary="@string/pref_summary_line_endings"
+            android:defaultValue="true" />
+
+        <SwitchPreferenceCompat
+            android:key="trim_whitespace"
+            android:title="@string/pref_title_trim_whitespace"
+            android:summary="@string/pref_summary_trim_whitespace"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/pref_category_workflows"
+        app:key="pref_category_workflows">
+
+        <SwitchPreferenceCompat
+            android:key="immediate_selected"
+            android:title="@string/pref_title_immediate_selected"
+            android:summary="@string/pref_summary_immediate_selected"
+            android:defaultValue="false" />
+
+        <SwitchPreferenceCompat
+            android:key="immediate_shared"
+            android:title="@string/pref_title_immediate_shared"
+            android:summary="@string/pref_summary_immediate_shared"
+            android:defaultValue="false" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/pref_category_limits"
+        app:key="pref_category_limits">
+
+        <SwitchPreferenceCompat
+            android:key="direct_send_large"
+            android:title="@string/pref_title_direct_send_large"
+            android:summary="@string/pref_summary_direct_send_large"
+            android:defaultValue="false" />
+
+        <EditTextPreference
+            android:key="warning_threshold"
+            android:title="@string/pref_title_warning_threshold"
+            android:summary="@string/pref_summary_warning_threshold"
+            android:defaultValue="10000"
+            android:inputType="number" />
+    </PreferenceCategory>
+
+    <PreferenceCategory
+        android:title="@string/pref_category_about"
+        app:key="pref_category_about">
+
+        <Preference
+            android:key="third_party_notices"
+            android:title="@string/pref_title_third_party"
+            android:summary="@string/pref_summary_third_party"
+            android:selectable="true" />
+    </PreferenceCategory>
+</PreferenceScreen>

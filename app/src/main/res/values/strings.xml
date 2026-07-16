@@ -1,0 +1,89 @@
+<resources>
+    <string name="app_name">Typing Assistant for InputStick</string>
+    <string name="title_settings">Settings</string>
+
+    <!-- Menu labels exposed to other apps -->
+    <string name="menu_stick_direct">Stick Type</string>
+    <string name="menu_stick_edit">Stick Edit</string>
+
+    <!-- Main UI -->
+    <string name="hint_editor">Type, paste, or dictate text</string>
+    <string name="source_manual">Manual entry</string>
+    <string name="source_selected_text">Selected text</string>
+    <string name="source_shared_text">Shared text</string>
+    <string name="source_shared_file">Shared file: %1$s</string>
+    <string name="character_count">%1$d characters</string>
+    <string name="action_paste">Paste</string>
+    <string name="action_clear">Clear</string>
+    <string name="action_send">Send to InputStick</string>
+    <string name="action_settings">Settings</string>
+    <string name="label_keyboard_layout">Keyboard layout</string>
+    <string name="label_append_enter">Append Enter</string>
+
+    <!-- Status -->
+    <string name="status_idle">Ready</string>
+    <string name="status_preparing">Preparing…</string>
+    <string name="status_connecting">Connecting to InputStick…</string>
+    <string name="status_sending">Sending…</string>
+    <string name="status_sent">Sent</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_inputstick_missing">InputStickUtility is not installed</string>
+
+    <!-- Dialogs / errors -->
+    <string name="error_title">Cannot send</string>
+    <string name="error_empty_text">There is no text to send.</string>
+    <string name="error_large_content">The text is very large (%1$d characters). Sending it may be slow or unreliable.</string>
+    <string name="error_hard_limit">The content is too large (%1$d characters). Reduce it before sending.</string>
+    <string name="error_unsupported_file">The shared file is not a supported text file.</string>
+    <string name="error_unreadable_file">The file could not be read. It may be inaccessible or not valid UTF-8 text.</string>
+    <string name="error_binary_file">The file appears to be binary.</string>
+    <string name="error_oversized_file">The file is too large.</string>
+    <string name="error_multiple_files">Please share only one file at a time.</string>
+    <string name="error_unknown">An unexpected error occurred.</string>
+    <string name="direct_send_disabled">Direct send is turned off in InputStick Typing Assistant settings.</string>
+    <string name="editor_menu_disabled">The editor menu is turned off in InputStick Typing Assistant settings.</string>
+    <string name="action_send_anyway">Send anyway</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_ok">OK</string>
+    <string name="action_learn_more">Learn more</string>
+    <string name="message_inputstick_utility_required">
+        InputStick Typing Assistant needs the official InputStickUtility app to manage Bluetooth connection and device pairing.
+    </string>
+    <string name="message_inputstick_utility_download">
+        Install InputStickUtility from the download page or Google Play, pair your InputStick receiver, then try again.
+    </string>
+
+    <!-- Settings -->
+    <string name="pref_category_menus">Menus</string>
+    <string name="pref_category_workflows">Workflows</string>
+    <string name="pref_category_typing">Typing</string>
+    <string name="pref_category_limits">Limits</string>
+    <string name="pref_title_enable_direct_send">Show "Send to InputStick" menu</string>
+    <string name="pref_summary_enable_direct_send">Send text immediately without opening the editor.</string>
+    <string name="pref_title_enable_editor">Show "Edit in InputStick" menu</string>
+    <string name="pref_summary_enable_editor">Open text in the editor for review before sending.</string>
+    <string name="pref_title_direct_send_large">Allow direct send of large content</string>
+    <string name="pref_summary_direct_send_large">When off, large content sent directly will be rejected.</string>
+    <string name="pref_category_about">About</string>
+    <string name="pref_title_third_party">Third-party notices</string>
+    <string name="pref_summary_third_party">Open-source licenses and attribution.</string>
+    <string name="pref_title_keyboard_layout">Keyboard layout</string>
+    <string name="pref_summary_keyboard_layout">Must match the layout on the target USB host.</string>
+    <string name="pref_title_append_enter">Append Enter</string>
+    <string name="pref_summary_append_enter">Press Enter after typing the text.</string>
+    <string name="pref_title_immediate_selected">Send selected text immediately</string>
+    <string name="pref_summary_immediate_selected">Skip review when text is selected in another app.</string>
+    <string name="pref_title_immediate_shared">Send shared text immediately</string>
+    <string name="pref_summary_immediate_shared">Skip review when text is shared from another app.</string>
+    <string name="pref_title_tab_size">Tab size</string>
+    <string name="pref_summary_tab_size">Number of spaces to use for each tab character.</string>
+    <string name="pref_title_preserve_tabs">Keep tabs</string>
+    <string name="pref_summary_preserve_tabs">Send tab characters instead of spaces.</string>
+    <string name="pref_title_line_endings">Normalize line endings</string>
+    <string name="pref_summary_line_endings">Convert CRLF and CR to LF before sending.</string>
+    <string name="pref_title_trim_whitespace">Trim leading/trailing whitespace</string>
+    <string name="pref_summary_trim_whitespace">Remove extra whitespace around the text.</string>
+    <string name="pref_title_warning_threshold">Large-content warning</string>
+    <string name="pref_summary_warning_threshold">Warn when sending more than this many characters.</string>
+</resources>
